@@ -29,6 +29,21 @@ public class MainCtr {
         return page;
     }
 
+    @RequestMapping("/project/projectDetail")
+    public ModelAndView projectDetailPage(@RequestParam Map<String, Object> requestMap) {
+        Map<String, Object> paramMap = requestMap;
+        ModelAndView model = new ModelAndView();
+
+        try {
+            model.setViewName("/landingDoobo/main/projectDetail");
+            model.addObject("seq", paramMap.get("seq"));
+        }catch (Exception ignored) {
+
+        }
+
+        return model;
+    }
+
     @RequestMapping("/ld/main/schBaseMain")
     public @ResponseBody Map<String, Object> schBaseMain(@RequestParam Map<String, Object> requestMap) {
         Map<String, Object> returnMap = new HashMap<String, Object>();
@@ -48,7 +63,7 @@ public class MainCtr {
 
             // FAQ 정보 조회
             List<Map<String, Object>> faqList = mainSvc.selectListfaq();
-            
+
             // 연락처 정보 조회
             Map<String, Object> contectInfo = mainSvc.selectOneContectInfo();
 
@@ -69,21 +84,6 @@ public class MainCtr {
         }
 
         return returnMap;
-    }
-
-    @RequestMapping("/project/projectDetail")
-    public ModelAndView projectDetailPage(@RequestParam Map<String, Object> requestMap) {
-        Map<String, Object> paramMap = requestMap;
-        ModelAndView model = new ModelAndView();
-
-        try {
-            model.setViewName("/landingDoobo/main/projectDetail");
-            model.addObject("seq", paramMap.get("seq"));
-        }catch (Exception ignored) {
-
-        }
-
-        return model;
     }
 
     @RequestMapping("/project/schProjectDetail")
