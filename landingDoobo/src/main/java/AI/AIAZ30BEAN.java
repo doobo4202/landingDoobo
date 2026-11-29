@@ -20,6 +20,12 @@ public class AIAZ30BEAN {
         return ret;
     }
 
+    public String saveInclCalcoRst2(String aaa){
+
+        String ret = "cccccc";
+        return ret;
+    }
+
 
 
 
