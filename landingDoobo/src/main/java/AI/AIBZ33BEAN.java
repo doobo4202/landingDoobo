@@ -6,3 +6,7 @@
  *
  */
 
+public String test() {
+
+    return "aa";
+}
