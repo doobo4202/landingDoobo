@@ -13,6 +13,11 @@ public class AIAZ30BEAN {
         String ret = "bb";
         return ret;
     }
+    public String saveInclCalcoRst2(String aaa){
+
+        String ret = "bb";
+        return ret;
+    }
 
 
 }

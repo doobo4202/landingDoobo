@@ -31,5 +31,11 @@ public String test() {
 }
 
 
+public String test2() {
+
+    return "ee";
+}
+
+
 
 
