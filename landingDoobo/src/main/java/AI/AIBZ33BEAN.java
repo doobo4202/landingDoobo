@@ -10,3 +10,9 @@ public String test() {
 
     return "aa";
 }
+
+public String test() {
+
+    return "bb";
+}
+
